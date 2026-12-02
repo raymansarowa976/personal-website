@@ -18,7 +18,7 @@ export const books: Book[] = [
     title: 'Designing Data-Intensive Applications',
     author: 'Martin Kleppmann',
     cover: '/books/ddia.jpg',
-    status: 'reading',
+    status: 'completed',
   },
   {
     title: 'Database Internals',

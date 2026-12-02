@@ -16,8 +16,7 @@ export const projects: Project[] = [
     description:
       'High-performance B2C productivity ecosystem combining a Next.js web dashboard and a Manifest V3 browser extension to dynamically block and limit distracting websites based on custom schedules. Features a Redis-backed cache-first sync engine, AI-assisted scheduling via natural language input, and semantic domain classification using pgvector.',
     stack: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Redis', 'Auth.js', 'Zod', 'Turborepo', 'Chrome Extension MV3'],
-    websiteUrl: 'https://blocklock.app',
-    inProgress: true,
+    websiteUrl: 'https://chromewebstore.google.com/detail/block-lock/mjpbkgmdhepkfdmlanakdidjehcelgbi',
     accent: '#7c3aed',
   },
   {
